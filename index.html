@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Luna Agent Status SPA</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>🃏 Luna — Runtime Snapshot</h1>
+      <p class="subtitle">Simple SPA showing current environment and active child agents.</p>
+
+      <section class="card" id="environment-card">
+        <h2>Current Environment</h2>
+        <ul id="environment-list"></ul>
+      </section>
+
+      <section class="card" id="agents-card">
+        <h2>Agents Operating Under Luna</h2>
+        <div id="agents-content"></div>
+      </section>
+
+      <section class="card" id="meta-card">
+        <h2>Snapshot Meta</h2>
+        <ul id="meta-list"></ul>
+      </section>
+    </main>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
